@@ -83,3 +83,12 @@ mobile-product-segmentation-recommendation/
 ├── product_data.csv
 └── README.md# mobile-product-segmentation-recommendation
 A machine learning project for customer segmentation and mobile product recommendation using K-Means clustering, customer review analysis, and similarity-based recommendations.
+
+## 🚀 How to Run
+
+Install the required libraries:
+
+```bash
+pip install pandas numpy scikit-learn matplotlib streamlit
+
+streamlit run review.py

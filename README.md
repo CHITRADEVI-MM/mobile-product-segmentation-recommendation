@@ -2,93 +2,73 @@
 
 ## 📌 Project Overview
 
-This project develops a machine learning-based mobile product segmentation and recommendation system using customer review data.
+This project develops an end-to-end unsupervised machine learning pipeline for mobile product segmentation and recommendation using **50,000 global customer review records** across **7 brands, 22 smartphone models, and 8 countries**.
 
-The project combines customer review analysis, K-Means clustering, and similarity-based recommendation to identify customer segments and recommend mobile products based on user preferences.
+It combines customer review analysis, **K-Means clustering**, and **Cosine Similarity** to identify distinct customer segments and recommend similar mobile products based on user preferences.
 
 ## 🎯 Objectives
 
-- Analyze customer reviews and mobile product information.
+- Clean and analyze global mobile review data and product ratings.
 - Identify meaningful customer segments using K-Means clustering.
-- Understand customer satisfaction and sentiment across different clusters.
+- Understand customer satisfaction, sentiment, and review engagement across clusters.
 - Recommend similar mobile products based on brand, price, and rating.
-- Build an interactive Streamlit application for visualization and recommendations.
+- Build an interactive Streamlit web application for cluster visualization and recommendations.
 
 ## 🛠️ Technologies Used
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Streamlit
-- K-Means Clustering
-- One-Hot Encoding
-- StandardScaler
-- Cosine Similarity
+- **Language:** Python
+- **Data Processing:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn (K-Means Clustering, One-Hot Encoding, StandardScaler, Cosine Similarity)
+- **Visualization:** Matplotlib, Seaborn
+- **Deployment:** Streamlit
 
 ## 🔄 Machine Learning Workflow
 
-1. Data Loading
-2. Data Cleaning
-3. Exploratory Data Analysis
+1. Data Loading & Inspection
+2. Data Cleaning (Model-wise Median Imputation & Sentiment Mapping)
+3. Exploratory Data Analysis (EDA)
 4. Feature Engineering
-5. Categorical Encoding
-6. Feature Scaling
-7. K-Means Clustering
+5. Categorical Encoding (One-Hot Encoding)
+6. Feature Scaling (StandardScaler)
+7. K-Means Clustering ($K = 3$)
 8. Customer Segment Analysis
-9. Similarity-Based Recommendation
-10. Streamlit Application
+9. Similarity-Based Product Recommendation (Cosine Similarity)
+10. Interactive Streamlit Deployment
 
 ## 👥 Customer Segmentation
 
-The project uses **K-Means clustering with K = 3** to identify three customer segments:
+Using **K-Means clustering with $K = 3$**, customers are grouped into three distinct segments based on overall rating, feature ratings (battery, camera, performance, design, display), sentiment, and helpful votes:
 
-- 🔵 **Cluster 0 – Moderately Satisfied Customers**
-- 🔴 **Cluster 1 – Dissatisfied Customers**
-- 🟢 **Cluster 2 – Highly Satisfied Customers**
-
-The clusters are analyzed using customer ratings, feature ratings, sentiment, and review engagement.
+- 🔵 **Cluster 0 – Moderately Satisfied Customers** (Avg Rating: 3.19 | Avg Helpful Votes: 3.87)
+- 🔴 **Cluster 1 – Dissatisfied Customers** (Avg Rating: 1.75 | Avg Helpful Votes: 1.95)
+- 🟢 **Cluster 2 – Highly Satisfied Customers** (Avg Rating: 4.35 | Avg Helpful Votes: 5.04)
 
 ## 📱 Product Recommendation
 
-The recommendation system accepts:
-
+The recommendation system accepts three user inputs:
 - **Brand**
 - **Price (USD)**
 - **Rating**
 
-The selected preferences are transformed using one-hot encoding and feature scaling. **Cosine similarity** is then used to identify the five most similar mobile products.
+User preferences are transformed using **One-Hot Encoding** and **StandardScaler**, and **Cosine Similarity** is applied to return the **Top 5 most similar mobile products** along with their similarity scores.
 
 ## 🖥️ Streamlit Application
 
-The project includes an interactive Streamlit application that provides:
-
+The interactive Streamlit dashboard (`review.py`) includes:
 - Customer cluster distribution
-- Rating distribution
-- Sentiment analysis
-- Helpful vote analysis
-- Review-year analysis
-- Verified purchase analysis
-- Cluster insights
-- Mobile product recommendations
+- Rating & sentiment distribution across clusters
+- Average helpful votes analysis
+- Review-year trend & verified purchase breakdown
+- Cluster bubble analysis & customer satisfaction insights
+- Interactive mobile product recommendation engine
 
 ## 📂 Project Structure
 
 ```text
 mobile-product-segmentation-recommendation/
 │
+├── Product_Seg.ipynb
 ├── review.py
 ├── mobile_clustered_data.csv
 ├── product_data.csv
-└── README.md# mobile-product-segmentation-recommendation
-A machine learning project for customer segmentation and mobile product recommendation using K-Means clustering, customer review analysis, and similarity-based recommendations.
-
-## 🚀 How to Run
-
-Install the required libraries:
-
-```bash
-pip install pandas numpy scikit-learn matplotlib streamlit
-
-streamlit run review.py
+└── README.md

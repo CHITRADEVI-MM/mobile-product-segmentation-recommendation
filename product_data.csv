@@ -1,0 +1,23 @@
+brand,model,price_usd,rating,battery_life_rating,camera_rating,performance_rating,design_rating,display_rating,dominant_cluster
+Apple,iPhone 13,1106.22,3.15,2.75,2.75,2.77,2.77,2.71,2
+Apple,iPhone 14,1101.63,3.18,2.74,2.78,2.72,2.77,2.76,2
+Apple,iPhone 15 Pro,1100.86,3.08,2.68,2.71,2.66,2.68,2.69,1
+Apple,iPhone SE,1103.48,3.1,2.73,2.7,2.73,2.69,2.74,1
+Google,Pixel 6,808.63,3.11,2.71,2.71,2.69,2.71,2.72,2
+Google,Pixel 7a,807.74,3.12,2.72,2.73,2.73,2.72,2.75,2
+Google,Pixel 8,799.05,3.12,2.73,2.72,2.69,2.74,2.74,2
+Motorola,Edge 50,510.01,3.09,2.67,2.7,2.7,2.69,2.71,1
+Motorola,Moto G Power,504.03,3.12,2.72,2.71,2.72,2.72,2.72,0
+Motorola,Razr 40,506.16,3.1,2.71,2.68,2.73,2.72,2.72,2
+OnePlus,OnePlus 11R,672.72,3.11,2.7,2.71,2.71,2.7,2.72,0
+OnePlus,OnePlus 12,670.12,3.13,2.73,2.75,2.72,2.72,2.71,2
+OnePlus,OnePlus Nord 3,672.94,3.14,2.73,2.73,2.74,2.68,2.74,2
+Realme,Realme 12 Pro,394.44,3.14,2.72,2.71,2.76,2.73,2.76,2
+Realme,Realme Narzo 70,392.19,3.12,2.74,2.73,2.75,2.71,2.73,2
+Samsung,Galaxy A55,907.03,3.09,2.72,2.68,2.66,2.69,2.65,1
+Samsung,Galaxy Note 20,901.12,3.14,2.74,2.73,2.76,2.75,2.73,0
+Samsung,Galaxy S24,894.8,3.07,2.68,2.66,2.65,2.68,2.67,1
+Samsung,Galaxy Z Flip,899.22,3.13,2.73,2.74,2.75,2.69,2.74,2
+Xiaomi,Mi 13 Pro,448.9,3.09,2.7,2.7,2.67,2.67,2.71,1
+Xiaomi,Poco X6,450.53,3.12,2.71,2.73,2.76,2.76,2.72,2
+Xiaomi,Redmi Note 13,449.68,3.11,2.72,2.72,2.72,2.71,2.7,2
